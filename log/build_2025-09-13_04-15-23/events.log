@@ -1,0 +1,110 @@
+[0.000000] (-) TimerEvent: {}
+[0.000230] (my_robot_pkg) JobQueued: {'identifier': 'my_robot_pkg', 'dependencies': OrderedDict()}
+[0.001150] (turtle_pkg) JobQueued: {'identifier': 'turtle_pkg', 'dependencies': OrderedDict()}
+[0.001219] (my_robot_pkg) JobStarted: {'identifier': 'my_robot_pkg'}
+[0.026155] (turtle_pkg) JobStarted: {'identifier': 'turtle_pkg'}
+[0.099355] (-) TimerEvent: {}
+[0.202294] (-) TimerEvent: {}
+[0.305274] (-) TimerEvent: {}
+[0.408234] (-) TimerEvent: {}
+[0.508851] (-) TimerEvent: {}
+[0.609242] (-) TimerEvent: {}
+[0.709792] (-) TimerEvent: {}
+[0.810330] (-) TimerEvent: {}
+[0.911179] (-) TimerEvent: {}
+[1.012006] (-) TimerEvent: {}
+[1.113923] (-) TimerEvent: {}
+[1.215465] (-) TimerEvent: {}
+[1.316041] (-) TimerEvent: {}
+[1.416438] (-) TimerEvent: {}
+[1.516954] (-) TimerEvent: {}
+[1.617576] (-) TimerEvent: {}
+[1.718050] (-) TimerEvent: {}
+[1.820641] (-) TimerEvent: {}
+[1.921117] (-) TimerEvent: {}
+[2.021731] (-) TimerEvent: {}
+[2.122546] (-) TimerEvent: {}
+[2.223325] (-) TimerEvent: {}
+[2.324700] (-) TimerEvent: {}
+[2.425316] (-) TimerEvent: {}
+[2.526674] (-) TimerEvent: {}
+[2.570481] (turtle_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/turtle_pkg', 'build', '--build-base', '/home/asmaaadel/ros2_ws/build/turtle_pkg/build', 'install', '--record', '/home/asmaaadel/ros2_ws/build/turtle_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/asmaaadel/ros2_ws/src/turtle_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'asmaaadel', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/asmaaadel', 'OLDPWD': '/home/asmaaadel/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/asmaaadel/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'asmaaadel', 'NAME': 'DESKTOP-4JAGR5L', 'WSL_INTEROP': '/run/WSL/2381_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.1.0_x64__8wekyb3d8bbwe:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/MinGW/bin:/mnt/c/Users/USER/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/USER/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/USER/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/USER/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/USER/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/asmaaadel/ros2_ws/install/turtle_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/asmaaadel/ros2_ws/build/turtle_pkg', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/asmaaadel/ros2_ws/build/turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages:/home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}, 'shell': False}
+[2.576059] (my_robot_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_robot_pkg', 'build', '--build-base', '/home/asmaaadel/ros2_ws/build/my_robot_pkg/build', 'install', '--record', '/home/asmaaadel/ros2_ws/build/my_robot_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/asmaaadel/ros2_ws/src/my_robot_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'asmaaadel', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/asmaaadel', 'OLDPWD': '/home/asmaaadel/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/asmaaadel/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'asmaaadel', 'NAME': 'DESKTOP-4JAGR5L', 'WSL_INTEROP': '/run/WSL/2381_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.1.0_x64__8wekyb3d8bbwe:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/MinGW/bin:/mnt/c/Users/USER/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/USER/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/USER/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/USER/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/USER/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/asmaaadel/ros2_ws/install/turtle_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/asmaaadel/ros2_ws/build/my_robot_pkg', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/asmaaadel/ros2_ws/build/my_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asmaaadel/ros2_ws/install/my_robot_pkg/lib/python3.12/site-packages:/home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}, 'shell': False}
+[2.626942] (-) TimerEvent: {}
+[2.730062] (-) TimerEvent: {}
+[2.830596] (-) TimerEvent: {}
+[2.931078] (-) TimerEvent: {}
+[3.031582] (-) TimerEvent: {}
+[3.133565] (-) TimerEvent: {}
+[3.157450] (turtle_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[3.158088] (turtle_pkg) StdoutLine: {'line': b'creating ../../build/turtle_pkg/turtle_pkg.egg-info\n'}
+[3.158457] (my_robot_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[3.159159] (my_robot_pkg) StdoutLine: {'line': b'creating ../../build/my_robot_pkg/my_robot_pkg.egg-info\n'}
+[3.201693] (turtle_pkg) StdoutLine: {'line': b'writing ../../build/turtle_pkg/turtle_pkg.egg-info/PKG-INFO\n'}
+[3.202684] (turtle_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/turtle_pkg/turtle_pkg.egg-info/dependency_links.txt\n'}
+[3.203359] (turtle_pkg) StdoutLine: {'line': b'writing requirements to ../../build/turtle_pkg/turtle_pkg.egg-info/requires.txt\n'}
+[3.204759] (turtle_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/turtle_pkg/turtle_pkg.egg-info/top_level.txt\n'}
+[3.205360] (my_robot_pkg) StdoutLine: {'line': b'writing ../../build/my_robot_pkg/my_robot_pkg.egg-info/PKG-INFO\n'}
+[3.206362] (turtle_pkg) StdoutLine: {'line': b"writing manifest file '../../build/turtle_pkg/turtle_pkg.egg-info/SOURCES.txt'\n"}
+[3.207565] (my_robot_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/my_robot_pkg/my_robot_pkg.egg-info/dependency_links.txt\n'}
+[3.208127] (my_robot_pkg) StdoutLine: {'line': b'writing requirements to ../../build/my_robot_pkg/my_robot_pkg.egg-info/requires.txt\n'}
+[3.208329] (my_robot_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/my_robot_pkg/my_robot_pkg.egg-info/top_level.txt\n'}
+[3.208780] (my_robot_pkg) StdoutLine: {'line': b"writing manifest file '../../build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'\n"}
+[3.234099] (-) TimerEvent: {}
+[3.294475] (turtle_pkg) StdoutLine: {'line': b"reading manifest file '../../build/turtle_pkg/turtle_pkg.egg-info/SOURCES.txt'\n"}
+[3.295558] (turtle_pkg) StdoutLine: {'line': b"writing manifest file '../../build/turtle_pkg/turtle_pkg.egg-info/SOURCES.txt'\n"}
+[3.296148] (my_robot_pkg) StdoutLine: {'line': b"reading manifest file '../../build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'\n"}
+[3.296364] (turtle_pkg) StdoutLine: {'line': b'running build\n'}
+[3.296543] (turtle_pkg) StdoutLine: {'line': b'running build_py\n'}
+[3.296904] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/build/turtle_pkg/build\n'}
+[3.297387] (my_robot_pkg) StdoutLine: {'line': b"writing manifest file '../../build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'\n"}
+[3.297794] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/build/turtle_pkg/build/lib\n'}
+[3.298007] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/build/turtle_pkg/build/lib/turtle_pkg\n'}
+[3.298211] (my_robot_pkg) StdoutLine: {'line': b'running build\n'}
+[3.298416] (my_robot_pkg) StdoutLine: {'line': b'running build_py\n'}
+[3.298795] (turtle_pkg) StdoutLine: {'line': b'copying turtle_pkg/__init__.py -> /home/asmaaadel/ros2_ws/build/turtle_pkg/build/lib/turtle_pkg\n'}
+[3.299247] (turtle_pkg) StdoutLine: {'line': b'running install\n'}
+[3.299748] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/build/my_robot_pkg/build\n'}
+[3.299993] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/build/my_robot_pkg/build/lib\n'}
+[3.301219] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/build/my_robot_pkg/build/lib/my_robot_pkg\n'}
+[3.302208] (my_robot_pkg) StdoutLine: {'line': b'copying my_robot_pkg/__init__.py -> /home/asmaaadel/ros2_ws/build/my_robot_pkg/build/lib/my_robot_pkg\n'}
+[3.302979] (my_robot_pkg) StdoutLine: {'line': b'running install\n'}
+[3.311521] (turtle_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[3.313970] (my_robot_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[3.334445] (-) TimerEvent: {}
+[3.357544] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg\n'}
+[3.358346] (turtle_pkg) StdoutLine: {'line': b'copying /home/asmaaadel/ros2_ws/build/turtle_pkg/build/lib/turtle_pkg/__init__.py -> /home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg\n'}
+[3.359908] (turtle_pkg) StdoutLine: {'line': b'byte-compiling /home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg/__init__.py to __init__.cpython-312.pyc\n'}
+[3.360697] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/my_robot_pkg/lib/python3.12/site-packages/my_robot_pkg\n'}
+[3.361621] (turtle_pkg) StdoutLine: {'line': b'running install_data\n'}
+[3.362170] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/turtle_pkg/share/ament_index\n'}
+[3.362684] (my_robot_pkg) StdoutLine: {'line': b'copying /home/asmaaadel/ros2_ws/build/my_robot_pkg/build/lib/my_robot_pkg/__init__.py -> /home/asmaaadel/ros2_ws/install/my_robot_pkg/lib/python3.12/site-packages/my_robot_pkg\n'}
+[3.363176] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/turtle_pkg/share/ament_index/resource_index\n'}
+[3.363538] (my_robot_pkg) StdoutLine: {'line': b'byte-compiling /home/asmaaadel/ros2_ws/install/my_robot_pkg/lib/python3.12/site-packages/my_robot_pkg/__init__.py to __init__.cpython-312.pyc\n'}
+[3.363780] (turtle_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/turtle_pkg/share/ament_index/resource_index/packages\n'}
+[3.364394] (my_robot_pkg) StdoutLine: {'line': b'running install_data\n'}
+[3.364817] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/my_robot_pkg/share/ament_index\n'}
+[3.365234] (turtle_pkg) StdoutLine: {'line': b'copying resource/turtle_pkg -> /home/asmaaadel/ros2_ws/install/turtle_pkg/share/ament_index/resource_index/packages\n'}
+[3.365419] (turtle_pkg) StdoutLine: {'line': b'copying package.xml -> /home/asmaaadel/ros2_ws/install/turtle_pkg/share/turtle_pkg\n'}
+[3.365773] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/my_robot_pkg/share/ament_index/resource_index\n'}
+[3.366239] (turtle_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.366518] (my_robot_pkg) StdoutLine: {'line': b'creating /home/asmaaadel/ros2_ws/install/my_robot_pkg/share/ament_index/resource_index/packages\n'}
+[3.366946] (my_robot_pkg) StdoutLine: {'line': b'copying resource/my_robot_pkg -> /home/asmaaadel/ros2_ws/install/my_robot_pkg/share/ament_index/resource_index/packages\n'}
+[3.367298] (my_robot_pkg) StdoutLine: {'line': b'copying package.xml -> /home/asmaaadel/ros2_ws/install/my_robot_pkg/share/my_robot_pkg\n'}
+[3.367583] (my_robot_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.418309] (turtle_pkg) StdoutLine: {'line': b'Copying ../../build/turtle_pkg/turtle_pkg.egg-info to /home/asmaaadel/ros2_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg-0.0.0-py3.12.egg-info\n'}
+[3.424502] (my_robot_pkg) StdoutLine: {'line': b'Copying ../../build/my_robot_pkg/my_robot_pkg.egg-info to /home/asmaaadel/ros2_ws/install/my_robot_pkg/lib/python3.12/site-packages/my_robot_pkg-0.0.0-py3.12.egg-info\n'}
+[3.425043] (turtle_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[3.426694] (my_robot_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[3.434678] (-) TimerEvent: {}
+[3.535191] (-) TimerEvent: {}
+[3.635576] (-) TimerEvent: {}
+[3.725131] (my_robot_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/asmaaadel/ros2_ws/build/my_robot_pkg/install.log'\n"}
+[3.731372] (turtle_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/asmaaadel/ros2_ws/build/turtle_pkg/install.log'\n"}
+[3.735867] (-) TimerEvent: {}
+[3.802378] (my_robot_pkg) CommandEnded: {'returncode': 0}
+[3.834633] (my_robot_pkg) JobEnded: {'identifier': 'my_robot_pkg', 'rc': 0}
+[3.836579] (-) TimerEvent: {}
+[3.838003] (turtle_pkg) CommandEnded: {'returncode': 0}
+[3.853477] (turtle_pkg) JobEnded: {'identifier': 'turtle_pkg', 'rc': 0}
+[3.856609] (-) EventReactorShutdown: {}
