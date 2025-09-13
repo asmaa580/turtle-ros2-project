@@ -34,7 +34,7 @@ class TurtleCatcher(Node):
         req.name = name
         future = self.spawn_client.call_async(req)
 
-        # Non-blocking: wait in the background
+       
         future.add_done_callback(lambda f, n=name: self.handle_spawn_result(f, n))
 
     def handle_spawn_result(self, future, name):
@@ -82,4 +82,5 @@ def main():
     rclpy.shutdown()
 
 if __name__ == '__main__':
+
     main()
